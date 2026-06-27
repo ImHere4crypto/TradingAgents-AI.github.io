@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mevscan": {
+      "type": "sse",
+      "url": "https://eigenphi.com/sse",
+      "headers": {
+        "Authorization": "Bearer ${MEVSCAN_API_KEY}"
+      }
+    }
+  }
+}
